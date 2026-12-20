@@ -48,14 +48,14 @@ The goal isn't simply to solve problems—it's to understand the underlying patt
 
 | Category | Solved | Total |
 |----------|-------:|------:|
-| Total | 327 | 4143 |
-| Easy | 148 | 980 |
-| Medium | 149 | 2162 |
-| Hard | 30 | 1001 |
+| Total | 327 | 4147 |
+| Easy | 148 | 981 |
+| Medium | 149 | 2164 |
+| Hard | 30 | 1002 |
 
-**Global Ranking:** 465,872
+**Global Ranking:** 466,077
 
-_Last updated: 2026-12-19 03:23 UTC_
+_Last updated: 2026-12-20 03:03 UTC_
 
 <!--END_SECTION:leetcode_stats-->
 
