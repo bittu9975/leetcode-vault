@@ -53,9 +53,9 @@ The goal isn't simply to solve problems—it's to understand the underlying patt
 | Medium | 149 | 2166 |
 | Hard | 30 | 1003 |
 
-**Global Ranking:** 466,381
+**Global Ranking:** 466,575
 
-_Last updated: 2026-12-21 03:26 UTC_
+_Last updated: 2026-12-22 05:00 UTC_
 
 <!--END_SECTION:leetcode_stats-->
 
